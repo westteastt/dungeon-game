@@ -1,0 +1,9 @@
+{
+  "entities": [
+    { "type": "player", "x": 1, "y": 1 },
+    { "type": "zombie_toast", "x": 2, "y": 1 },
+    { "type": "mercenary", "x": 3, "y": 1 },
+    { "type": "exit", "x": 50, "y": 50 }
+  ],
+  "goal-condition": { "goal": "exit" }
+}

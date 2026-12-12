@@ -1,0 +1,11 @@
+{
+  "entities": [
+    { "type": "player", "x": 1, "y": 1 },
+    { "type": "mercenary", "x": 2, "y": 1 },
+    { "type": "treasure", "x": 3, "y": 1 },
+    { "type": "wood", "x": 4, "y": 1 },
+    { "type": "arrow", "x": 5, "y": 1 },
+    { "type": "exit", "x": 50, "y": 50 }
+  ],
+  "goal-condition": { "goal": "exit" }
+}

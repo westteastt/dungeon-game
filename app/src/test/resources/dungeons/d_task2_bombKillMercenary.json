@@ -1,0 +1,15 @@
+{
+  "entities": [
+    { "type": "player", "x": 2, "y": 2 },
+    { "type": "boulder", "x": 3, "y": 2 },
+    { "type": "switch", "x": 4, "y": 2 },
+    { "type": "bomb", "x": 3, "y": 3 },
+    { "type": "mercenary", "x": 7, "y": 3 },
+    { "type": "wall", "x": 6, "y": 3 },
+    { "type": "wall", "x": 8, "y": 3 },
+    { "type": "wall", "x": 7, "y": 2 },
+    { "type": "wall", "x": 7, "y": 4 },
+    { "type": "exit", "x": 90, "y": 90 }
+  ],
+  "goal-condition": { "goal": "exit" }
+}

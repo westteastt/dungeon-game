@@ -1,0 +1,11 @@
+{
+  "entities": [
+    { "type": "player", "x": 1, "y": 1 },
+    { "type": "zombie_toast", "x": 2, "y": 1 },
+    { "type": "spider", "x": 3, "y": 1 },
+    { "type": "boulder", "x": 3, "y": 0 },
+    { "type": "mercenary", "x": 0, "y": 1 },
+    { "type": "exit", "x": 90, "y": 90 }
+  ],
+  "goal-condition": { "goal": "exit" }
+}

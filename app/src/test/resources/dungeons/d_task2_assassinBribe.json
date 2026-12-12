@@ -1,0 +1,9 @@
+{
+  "entities": [
+    { "type": "player", "x": 1, "y": 1 },
+    { "type": "treasure", "x": 2, "y": 1 },
+    { "type": "assassin", "x": 6, "y": 1 },
+    { "type": "exit", "x": 50, "y": 50 }
+  ],
+  "goal-condition": { "goal": "exit" }
+}
